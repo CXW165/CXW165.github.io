@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="松风阁 —— 一纸墨香，半盏清欢。记录生活、读书与所思。" />
+  <meta name="theme-color" content="#f5f1e8" />
+  <title>松风阁 · 墨香小记</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 宣纸纹理 -->
+  <div class="paper-texture" aria-hidden="true"></div>
+
+  <!-- 侧边竖排装饰诗句 -->
+  <div class="side-verse" aria-hidden="true">明月松间照 · 清泉石上流</div>
+
+  <!-- 顶部导航 -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#home" class="brand" aria-label="返回首页">
+        <span class="brand-seal">墨</span>
+        <span class="brand-name">松风阁</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#home" class="nav-link active" data-section="home">首页</a>
+        <span class="nav-divider">·</span>
+        <a href="#about" class="nav-link" data-section="about">关于</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 首页 -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <p class="hero-eyebrow">— 一纸墨香，半盏清欢 —</p>
+          <h1 class="hero-title">松风阁</h1>
+          <p class="hero-subtitle">记录生活里的风、月、书与茶</p>
+          <div class="hero-divider"><span>❖</span></div>
+          <blockquote class="hero-quote">
+            <p>松风吹解带，山月照弹琴。</p>
+            <cite>— 唐 · 王维</cite>
+          </blockquote>
+          <a href="#posts" class="hero-btn">入阁阅墨 <span>&darr;</span></a>
+        </div>
+        <div class="hero-right">
+          <div class="ink-wash" aria-hidden="true"></div>
+          <div class="hero-stamp" aria-hidden="true">
+            <span>松</span><span>风</span><span>阁</span>
+          </div>
+          <p class="hero-vertical-note">岁次丙午 · 闲云野鹤</p>
+        </div>
+      </div>
+      <div class="hero-bottom-fade" aria-hidden="true"></div>
+    </section>
+
+    <!-- 文章展示（首页内容区） -->
+    <section id="posts" class="posts-section">
+      <div class="section-heading reveal">
+        <span class="heading-line"></span>
+        <h2>近期墨迹</h2>
+        <span class="heading-line"></span>
+      </div>
+      <p class="section-subtitle reveal"> Recently Written </p>
+
+      <div class="post-list">
+        <article class="post-card reveal">
+          <div class="post-meta">
+            <time datetime="2026-11-20">丙午年 · 冬</time>
+            <span class="post-tag">随笔</span>
+          </div>
+          <h3 class="post-title">山居听雨</h3>
+          <p class="post-excerpt">夜来听雨，滴答于檐下。煮一壶老茶，翻半卷旧书，尘事渐远，心亦安然。窗外竹影摇曳，恍惚间不知身在何处……</p>
+          <button class="post-toggle" type="button" aria-expanded="false">阅读全文 <span>&darr;</span></button>
+          <div class="post-full" hidden>
+            <p>夜来听雨，滴答于檐下。煮一壶老茶，翻半卷旧书，尘事渐远，心亦安然。窗外竹影摇曳，恍惚间不知身在何处。</p>
+            <p>雨声是最古老的梵音。它落在瓦上，落在荷上，也落在心上。世间的喧嚣，都被这一夜的雨洗得干干净净。</p>
+            <p>忽忆起少年时，也是这样的雨夜，和友人秉烛夜谈，说江湖，说梦想。如今各奔东西，唯余雨声如旧。</p>
+            <p class="post-end">❖ &nbsp; 完 &nbsp; ❖</p>
+          </div>
+        </article>
+
+        <article class="post-card reveal">
+          <div class="post-meta">
+            <time datetime="2026-10-08">丙午年 · 秋</time>
+            <span class="post-tag">读书</span>
+          </div>
+          <h3 class="post-title">秋夜读陶公</h3>
+          <p class="post-excerpt">"采菊东篱下，悠然见南山。" 千百年过去，这份淡然依旧动人。在这个匆忙的时代，我们是否还能慢下来，看一眼南山？……</p>
+          <button class="post-toggle" type="button" aria-expanded="false">阅读全文 <span>&darr;</span></button>
+          <div class="post-full" hidden>
+            <p>"采菊东篱下，悠然见南山。" 千百年过去，这份淡然依旧动人。</p>
+            <p>在这个匆忙的时代，我们是否还能慢下来，看一眼南山？城市里没有南山，但心底或许还留着一方田园。</p>
+            <p>读书的意义，大概便是在奔波劳碌中，时时记起还有一种生活叫做"悠然"。</p>
+            <p class="post-end">❖ &nbsp; 完 &nbsp; ❖</p>
+          </div>
+        </article>
+
+        <article class="post-card reveal">
+          <div class="post-meta">
+            <time datetime="2026-09-15">丙午年 · 秋</time>
+            <span class="post-tag">茶事</span>
+          </div>
+          <h3 class="post-title">一盏清欢</h3>
+          <p class="post-excerpt">雪沫乳花浮午盏，蓼茸蒿笋试春盘。人间有味是清欢。所谓清欢，不过是粗茶淡饭里的真意，是寻常日子里的光……</p>
+          <button class="post-toggle" type="button" aria-expanded="false">阅读全文 <span>&darr;</span></button>
+          <div class="post-full" hidden>
+            <p>雪沫乳花浮午盏，蓼茸蒿笋试春盘。人间有味是清欢。</p>
+            <p>所谓清欢，不过是粗茶淡饭里的真意，是寻常日子里的光。不必山珍海味，不需觥筹交错，一盏清茶，一本书，便足以慰藉风尘。</p>
+            <p>愿你我都能在烟火人间里，守住这一份清欢。</p>
+            <p class="post-end">❖ &nbsp; 完 &nbsp; ❖</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="posts-tip reveal">— 墨迹有限，来日方长 —</p>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="about-section">
+      <div class="about-inner">
+        <div class="about-stamp" aria-hidden="true">
+          <span>闲</span><span>云</span><span>野</span><span>鹤</span>
+        </div>
+        <div class="about-content reveal">
+          <div class="section-heading about-heading">
+            <span class="heading-line"></span>
+            <h2>关于在下</h2>
+            <span class="heading-line"></span>
+          </div>
+          <p class="about-lead">你好，我是一名热爱传统文化的写作者。</p>
+          <p>闲时读书、品茶、写字，偶有所得，便记于此。这里没有宏大的叙事，只有一些琐碎的思考与生活的片段。</p>
+          <p>若你也是同好，欢迎常来坐坐。清茶已备，候君一叙。</p>
+          <div class="about-signature">
+            <span class="signature-text">松风阁主人 · 敬上</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-seal">松风阁</div>
+      <p class="footer-quote">"宠辱不惊，看庭前花开花落；去留无意，望天上云卷云舒。"</p>
+      <p class="footer-copy">&copy; 2026 松风阁 &nbsp;·&nbsp; 以墨为友，以文会友</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
